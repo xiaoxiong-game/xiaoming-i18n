@@ -1,0 +1,11 @@
+/* 繁体：原来指定的简体字体，换成系统里对应的繁体字体；没有就用原来的 */
+@font-face { font-family: "Microsoft YaHei"; font-weight: 400; src: local("Microsoft JhengHei"), local("Microsoft YaHei"); }
+@font-face { font-family: "Microsoft YaHei"; font-weight: 700; src: local("Microsoft JhengHei Bold"), local("Microsoft YaHei Bold"); }
+@font-face { font-family: "PingFang SC"; font-weight: 400; src: local("PingFangTC-Regular"), local("PingFang TC"), local("PingFang SC"); }
+@font-face { font-family: "PingFang SC"; font-weight: 700; src: local("PingFangTC-Semibold"), local("PingFang TC Semibold"), local("PingFang SC Semibold"); }
+@font-face { font-family: "SimSun"; font-weight: 400; src: local("PMingLiU"), local("SimSun"); }
+@font-face { font-family: "Songti SC"; font-weight: 400; src: local("STSongti-TC-Regular"), local("Songti TC"), local("Songti SC"); }
+@font-face { font-family: "STSong"; font-weight: 400; src: local("STSongti-TC-Regular"), local("Songti TC"), local("STSong"); }
+@font-face { font-family: "KaiTi"; font-weight: 400; src: local("DFKai-SB"), local("BiauKai"), local("KaiTi"); }
+@font-face { font-family: "STKaiti"; font-weight: 400; src: local("STKaitiTC-Regular"), local("Kaiti TC"), local("BiauKai"), local("STKaiti"); }
+@font-face { font-family: "Kaiti SC"; font-weight: 400; src: local("STKaitiTC-Regular"), local("Kaiti TC"), local("BiauKai"), local("Kaiti SC"); }

@@ -1,0 +1,39 @@
+html { background: #0a0d0f; }
+body.end-body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% -10%, #1a2427 0%, #0a0d0f 60%) fixed; color: #c9d1d3; font-family: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif; }
+.end { max-width: 620px; margin: 0 auto; padding: 84px 26px 96px; opacity: 0; }
+.end.in { animation: end-in 1.6s ease .1s forwards; }
+.end .tag { color: #6c8589; font-size: 13px; letter-spacing: 6px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.end h1 { font-family: "Kaiti SC", "STKaiti", "KaiTi", serif; font-weight: 400; font-size: 44px; letter-spacing: 14px; color: #eef3f3; margin: 12px 0 44px; }
+.end p { font-size: 17px; line-height: 2.1; margin: 0 0 20px; text-indent: 2em; text-align: justify; }
+.end p.note { color: #7d898d; font-size: 15px; text-indent: 0; margin-top: 36px; padding-top: 18px; border-top: 1px solid #1f2b2f; }
+.end .links { margin-top: 48px; display: flex; flex-direction: column; gap: 10px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.end .links a, .end .links button { display: block; width: 100%; box-sizing: border-box; text-align: center; padding: 12px; border: 1px solid #263439; border-radius: 6px; background: #0f1619; color: #c9d1d3; font-size: 15px; text-decoration: none; cursor: pointer; font-family: inherit; }
+.end .links .main { border-color: #4f7d86; color: #fff; background: #13211f; }
+.end .links a:hover, .end .links button:hover { background: #172328; }
+.end .links #again { color: #8c979b; }
+.end .tease { margin-top: 64px; padding-top: 34px; border-top: 1px solid #1f2b2f; text-align: center; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.end .tease p { text-indent: 0; text-align: center; }
+.end .tease .line { margin: 0 0 22px; font: 19px/1.9 "Kaiti SC", "STKaiti", "KaiTi", serif; color: #e7e3da; letter-spacing: 1px; }
+.end .tease a { display: inline-block; padding: 11px 26px; border: 1px solid rgba(184, 163, 122, .55); border-radius: 6px; background: rgba(184, 163, 122, .08); color: #efe6d2; font-size: 15px; letter-spacing: 1px; text-decoration: none; transition: background .3s, box-shadow .3s; }
+.end .tease a:hover, .end .tease a:focus-visible { background: rgba(184, 163, 122, .16); box-shadow: 0 0 24px rgba(184, 163, 122, .16); outline: none; }
+.end .author { margin-top: 44px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.end .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.end .mini { display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 8px; background: rgba(255, 255, 255, .04); border: 1px solid #1f2b2f; text-decoration: none; color: inherit; min-width: 0; }
+.end a.mini:hover { border-color: rgba(184, 163, 122, .55); }
+.end .mini img { flex: none; width: 76px; height: 76px; border-radius: 6px; object-fit: cover; }
+.end .mini .qr { background: #fff; padding: 4px; box-sizing: content-box; width: 80px; height: 80px; }
+.end .mini .t { min-width: 0; font-size: 13px; color: #8d9a9d; line-height: 1.7; }
+.end .mini .t b { display: block; color: #efe6d2; font-size: 15px; font-weight: 400; }
+.end .mini .t .q { display: block; font-family: "Kaiti SC", "STKaiti", "KaiTi", serif; color: #d8cdb4; font-size: 14px; }
+.end .mini .go { display: inline-block; white-space: nowrap; color: #d9b07a; }
+.end .mini .id { font-family: Consolas, Menlo, monospace; color: #e7e3da; }
+.end .mini .copy { margin-left: 6px; padding: 0 8px; border: 1px solid #4b5a5e; border-radius: 4px; background: transparent; color: #e7e3da; font-size: 12px; cursor: pointer; }
+@keyframes end-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (max-width: 600px) {
+  .end { padding: 56px 20px 72px; }
+  .end h1 { font-size: 34px; letter-spacing: 10px; margin-bottom: 32px; }
+  .end p { font-size: 16px; line-height: 2; }
+  .end .tease .line { font-size: 18px; }
+  .end .duo { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .end.in { animation: none; opacity: 1; } }

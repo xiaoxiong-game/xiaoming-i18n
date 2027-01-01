@@ -1,0 +1,9 @@
+/* 首页右上角的语言切换 */
+.langsw { position: absolute; top: 18px; right: 22px; z-index: 9; display: flex; align-items: center; }
+.langsw button { margin: 0; padding: 7px 2px; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; box-shadow: none; color: rgba(255, 255, 255, .6); font: 15px/1 "PingFang SC", "Microsoft YaHei", sans-serif; letter-spacing: 0; cursor: pointer; }
+.langsw button + button { position: relative; margin-left: 21px; }
+.langsw button + button::before { content: ""; position: absolute; left: -11px; top: 8px; height: 13px; border-left: 1px solid rgba(255, 255, 255, .3); }
+.langsw button:hover { color: #fff; background: none; }
+.langsw button[aria-pressed="true"] { color: #fff; font-weight: 600; border-bottom-color: rgba(255, 255, 255, .75); cursor: default; }
+.langsw button:focus-visible { outline: 2px solid rgba(255, 255, 255, .7); outline-offset: 3px; }
+@media (max-width: 500px) { .langsw { top: 12px; right: 14px; } }
