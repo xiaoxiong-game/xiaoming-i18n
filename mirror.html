@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><script src="js/platform.js"></script><script src="js/lang.js"></script><script>(function(w,d){var q=[],ne=0,B=w.bearStats={g:"xiaoming",b:"gh-20261223",q:q,platform:(w.GAME_PLATFORM||{}).id||"",lang:(w.LANG||{}).cur||""};function f(k){return function(){if(!B.live&&q.length<300)q.push([Date.now(),k].concat([].slice.call(arguments)))}}function er(k,a,m){if(!B.live&&ne<20&&q.length<300){ne++;q.push([Date.now(),'e',k,a,m])}}function fn(u){return String(u||'').split(/[?#]/)[0].split('/').pop()}B.p=f('p');B.screen=f('screen');B.init=f('init');B.off=f('off');q.push([Date.now(),'h',location.hash]);w.addEventListener('hashchange',function(){if(!B.live&&q.length<300)q.push([Date.now(),'h',location.hash])});d.addEventListener('click',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'c',e.target])},true);d.addEventListener('submit',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'s',e.target])},true);d.addEventListener('keydown',function(e){var t=e.target;if(!B.live&&e.key==='Enter'&&!e.isComposing&&!e.shiftKey&&t&&/^(INPUT|TEXTAREA)$/.test(t.tagName)&&q.length<300)q.push([Date.now(),'k',t])},true);w.addEventListener('error',function(e){try{var t=e.target;if(t&&t!==w&&t.tagName&&(t.src||t.href))er('load',t.tagName.toLowerCase(),fn(t.src||t.href));else er('js',fn(e.filename)+':'+(e.lineno||0),e.message)}catch(x){}},true);w.addEventListener('unhandledrejection',function(e){try{var r=e.reason;er('promise','',r&&r.message?r.message:String(r))}catch(x){}});if((w.GAME_PLATFORM||{}).stats)w.addEventListener('load',function(){setTimeout(function(){var s=d.createElement('script');s.src=/\.github\.io$/.test(location.hostname)?"/stats/bear-stats.js":"bear-stats.js";s.async=true;d.head.appendChild(s)},50)})})(window,document)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>码仓 · LJU OSC 镜像</title>
+<link rel="stylesheet" href="css/common.css">
+<style>
+body { background: #fff; color: #1f2328; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 14px; }
+a { color: #0969da; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mh { background: #24292f; color: #fff; }
+.mh .in { max-width: 1012px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 16px; }
+.mh b { font-size: 16px; }
+.mh small { color: #8c959f; }
+.mh form { flex: 1; max-width: 340px; margin-left: auto; }
+.mh input { width: 100%; background: #24292f; border: 1px solid #57606a; border-radius: 6px; color: #fff; padding: 5px 10px; }
+.wrap { max-width: 1012px; margin: 0 auto; padding: 20px 16px 40px; }
+.sync { background: #fff8c5; border: 1px solid #d4a72c66; border-radius: 6px; padding: 10px 14px; margin-bottom: 16px; }
+.repo-h { font-size: 20px; margin: 0 0 12px; }
+.repo-h img { width: 22px; height: 22px; border-radius: 50%; vertical-align: -5px; margin-right: 6px; }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid #d0d7de; margin-bottom: 16px; }
+.tabs a { padding: 8px 14px; color: #1f2328; border-bottom: 2px solid transparent; }
+.tabs a.on { border-color: #fd8c73; font-weight: 600; }
+.box { border: 1px solid #d0d7de; border-radius: 6px; margin-bottom: 16px; overflow: hidden; }
+.box .bh { background: #f6f8fa; padding: 10px 14px; border-bottom: 1px solid #d0d7de; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.box .bh img { width: 20px; height: 20px; border-radius: 50%; }
+.box .bh .muted { color: #656d76; margin-left: auto; }
+.frow { display: flex; padding: 8px 14px; border-top: 1px solid #d8dee4; gap: 10px; }
+.frow:first-child { border-top: 0; }
+.frow .ic { width: 18px; color: #54aeff; }
+.frow .nm { width: 220px; }
+.frow .msg { flex: 1; color: #656d76; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.frow .tm { color: #656d76; }
+.md { padding: 16px 24px; line-height: 1.7; font-size: 15px; }
+.md h1 { font-size: 26px; border-bottom: 1px solid #d8dee4; padding-bottom: 6px; }
+.md h2 { font-size: 20px; border-bottom: 1px solid #d8dee4; padding-bottom: 4px; }
+.md code { background: #eff1f3; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+.md table { border-collapse: collapse; }
+.md th, .md td { border: 1px solid #d0d7de; padding: 5px 12px; }
+.md th { background: #f6f8fa; }
+pre.code { margin: 0; padding: 12px 16px; font: 13px/1.6 Consolas, monospace; overflow-x: auto; white-space: pre; }
+pre.code .add { background: #dafbe1; display: block; }
+pre.code .del { background: #ffebe9; display: block; }
+.crow { display: flex; padding: 10px 14px; border-top: 1px solid #d8dee4; gap: 10px; align-items: center; }
+.crow:first-child { border-top: 0; }
+.crow img { width: 20px; height: 20px; border-radius: 50%; }
+.crow .t { flex: 1; }
+.crow .t a { color: #1f2328; font-weight: 600; }
+.crow .t div { color: #656d76; font-size: 12px; margin-top: 2px; }
+.sha { font-family: Consolas, monospace; font-size: 12px; border: 1px solid #d0d7de; border-radius: 6px; padding: 2px 8px; color: #1f2328; }
+.day { color: #656d76; font-size: 13px; margin: 14px 0 6px; }
+.user { display: flex; gap: 24px; }
+.user .l { width: 230px; flex: none; }
+.user .l img { width: 230px; height: 230px; border-radius: 50%; object-fit: cover; border: 1px solid #d0d7de; cursor: zoom-in; }
+.user .l h2 { margin: 10px 0 0; font-size: 22px; }
+.user .l .lg { color: #656d76; font-size: 18px; }
+.user .r { flex: 1; }
+.rcard { border: 1px solid #d0d7de; border-radius: 6px; padding: 14px; margin-bottom: 10px; }
+.rcard p { color: #656d76; margin: 6px 0 0; }
+footer { text-align: center; color: #8c959f; font-size: 12px; padding: 20px; }
+@media (max-width: 760px) {
+  .user { flex-direction: column; }
+  .frow { flex-wrap: wrap; row-gap: 2px; }
+  .frow .nm { width: auto; flex: 1; min-width: 0; }
+  .frow .msg { order: 1; flex-basis: 100%; padding-left: 28px; }
+  .frow .msg:empty { display: none; }
+}
+</style>
+</head>
+<body>
+<header class="mh"><div class="in"><a href="#/" style="color:#fff"><b>码仓</b></a><small>LJU OSC · GitHub 镜像 · 每小时同步</small><form id="sf"><input id="q" placeholder="搜索用户或仓库" aria-label="搜索用户或仓库"></form></div></header>
+<main class="wrap" id="main"></main>
+<footer>码仓由临江大学开源社维护，仅供校内加速访问 · 本站内容为虚构作品《河灯秘事》的一部分</footer>
+<script>LANG.dom()</script>
+<script>LANG.js('js/core.js')</script>
+<script>LANG.js('js/page-mirror.js')</script>
+</body>
+</html>

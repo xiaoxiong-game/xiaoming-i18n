@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><script src="js/platform.js"></script><script src="js/lang.js"></script><script>(function(w,d){var q=[],ne=0,B=w.bearStats={g:"xiaoming",b:"gh-20261223",q:q,platform:(w.GAME_PLATFORM||{}).id||"",lang:(w.LANG||{}).cur||""};function f(k){return function(){if(!B.live&&q.length<300)q.push([Date.now(),k].concat([].slice.call(arguments)))}}function er(k,a,m){if(!B.live&&ne<20&&q.length<300){ne++;q.push([Date.now(),'e',k,a,m])}}function fn(u){return String(u||'').split(/[?#]/)[0].split('/').pop()}B.p=f('p');B.screen=f('screen');B.init=f('init');B.off=f('off');q.push([Date.now(),'h',location.hash]);w.addEventListener('hashchange',function(){if(!B.live&&q.length<300)q.push([Date.now(),'h',location.hash])});d.addEventListener('click',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'c',e.target])},true);d.addEventListener('submit',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'s',e.target])},true);d.addEventListener('keydown',function(e){var t=e.target;if(!B.live&&e.key==='Enter'&&!e.isComposing&&!e.shiftKey&&t&&/^(INPUT|TEXTAREA)$/.test(t.tagName)&&q.length<300)q.push([Date.now(),'k',t])},true);w.addEventListener('error',function(e){try{var t=e.target;if(t&&t!==w&&t.tagName&&(t.src||t.href))er('load',t.tagName.toLowerCase(),fn(t.src||t.href));else er('js',fn(e.filename)+':'+(e.lineno||0),e.message)}catch(x){}},true);w.addEventListener('unhandledrejection',function(e){try{var r=e.reason;er('promise','',r&&r.message?r.message:String(r))}catch(x){}});if((w.GAME_PLATFORM||{}).stats)w.addEventListener('load',function(){setTimeout(function(){var s=d.createElement('script');s.src=/\.github\.io$/.test(location.hostname)?"/stats/bear-stats.js":"bear-stats.js";s.async=true;d.head.appendChild(s)},50)})})(window,document)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鹅聊空间</title>
+<link rel="stylesheet" href="css/common.css">
+<style>
+body { background: #dfe9f3 url('assets/img/pingping-lantern.jpg') center top/cover fixed; color: #222; }
+body.locked { background: #e9eef4; }
+.sp-bar { background: rgba(20, 40, 70, .88); color: #fff; }
+.sp-bar .in { max-width: 900px; margin: 0 auto; padding: 8px 16px; display: flex; align-items: center; gap: 12px; font-size: 14px; }
+.sp-bar b { font-size: 18px; color: #ffd24c; }
+.sp-wrap { max-width: 900px; margin: 18px auto 40px; padding: 0 16px; }
+.panel { background: rgba(255, 255, 255, .95); border-radius: 6px; padding: 18px 20px; margin-bottom: 14px; }
+.head { display: flex; gap: 16px; align-items: center; }
+.head img { width: 90px; height: 90px; border-radius: 6px; object-fit: cover; cursor: zoom-in; }
+.head h1 { margin: 0; font-size: 22px; }
+.head .info { color: #666; font-size: 13px; margin-top: 4px; }
+.tabs { display: flex; gap: 4px; margin-top: 14px; border-bottom: 2px solid #2b6cb0; }
+.tabs a { padding: 6px 14px; text-decoration: none; color: #2b6cb0; font-size: 14px; border-radius: 4px 4px 0 0; }
+.tabs a.on { background: #2b6cb0; color: #fff; }
+.gate { max-width: 420px; margin: 60px auto; text-align: center; }
+.gate input { width: 100%; padding: 9px; border: 1px solid #bbb; border-radius: 4px; margin: 10px 0; font-size: 15px; }
+.gate button { background: #2b6cb0; color: #fff; border: 0; border-radius: 4px; padding: 8px 24px; cursor: pointer; }
+.gate .err { color: #c00; font-size: 13px; min-height: 18px; }
+.item { border-bottom: 1px solid #eee; padding: 12px 0; }
+.item .t { color: #999; font-size: 12px; }
+.item h3 { margin: 0 0 6px; font-size: 16px; }
+.item h3 a { color: #2b6cb0; text-decoration: none; }
+.item p { margin: 6px 0; line-height: 1.8; }
+.item img { max-width: 280px; display: block; margin-top: 6px; cursor: zoom-in; }
+.msg { display: flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid #eee; }
+.msg img { width: 40px; height: 40px; border-radius: 4px; object-fit: cover; }
+.msg .n { color: #2b6cb0; font-size: 13px; }
+.msg .t { color: #999; font-size: 12px; margin-left: 8px; }
+.msg.anon .n { color: #888; }
+.msg.anon .body { color: #2c4a5a; font-family: SimSun, serif; }
+.anon-av { width: 40px; height: 40px; border-radius: 4px; background: #23343d; flex: none; }
+.blog p { text-indent: 2em; line-height: 1.95; margin: 0 0 12px; }
+footer { text-align: center; font-size: 12px; color: #667; padding: 10px; }
+</style>
+</head>
+<body>
+<div class="sp-bar"><div class="in"><b>鹅聊空间</b><span>看看好友在干什么</span></div></div>
+<main class="sp-wrap" id="main"></main>
+<footer>鹅聊空间 · 本站内容为虚构作品《河灯秘事》的一部分</footer>
+<script>LANG.dom()</script>
+<script>LANG.js('js/lunar-data.js')</script>
+<script>LANG.js('js/core.js')</script>
+<script>LANG.js('js/page-space.js')</script>
+</body>
+</html>

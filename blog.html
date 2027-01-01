@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><script src="js/platform.js"></script><script src="js/lang.js"></script><script>(function(w,d){var q=[],ne=0,B=w.bearStats={g:"xiaoming",b:"gh-20261223",q:q,platform:(w.GAME_PLATFORM||{}).id||"",lang:(w.LANG||{}).cur||""};function f(k){return function(){if(!B.live&&q.length<300)q.push([Date.now(),k].concat([].slice.call(arguments)))}}function er(k,a,m){if(!B.live&&ne<20&&q.length<300){ne++;q.push([Date.now(),'e',k,a,m])}}function fn(u){return String(u||'').split(/[?#]/)[0].split('/').pop()}B.p=f('p');B.screen=f('screen');B.init=f('init');B.off=f('off');q.push([Date.now(),'h',location.hash]);w.addEventListener('hashchange',function(){if(!B.live&&q.length<300)q.push([Date.now(),'h',location.hash])});d.addEventListener('click',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'c',e.target])},true);d.addEventListener('submit',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'s',e.target])},true);d.addEventListener('keydown',function(e){var t=e.target;if(!B.live&&e.key==='Enter'&&!e.isComposing&&!e.shiftKey&&t&&/^(INPUT|TEXTAREA)$/.test(t.tagName)&&q.length<300)q.push([Date.now(),'k',t])},true);w.addEventListener('error',function(e){try{var t=e.target;if(t&&t!==w&&t.tagName&&(t.src||t.href))er('load',t.tagName.toLowerCase(),fn(t.src||t.href));else er('js',fn(e.filename)+':'+(e.lineno||0),e.message)}catch(x){}},true);w.addEventListener('unhandledrejection',function(e){try{var r=e.reason;er('promise','',r&&r.message?r.message:String(r))}catch(x){}});if((w.GAME_PLATFORM||{}).stats)w.addEventListener('load',function(){setTimeout(function(){var s=d.createElement('script');s.src=/\.github\.io$/.test(location.hostname)?"/stats/bear-stats.js":"bear-stats.js";s.async=true;d.head.appendChild(s)},50)})})(window,document)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>禾的小站</title>
+<link rel="stylesheet" href="css/common.css">
+<style>
+body { background: #fafaf7; color: #333; font-family: Georgia, "Songti SC", SimSun, serif; }
+.head { text-align: center; padding: 40px 16px 10px; }
+.head img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.head h1 { margin: 10px 0 4px; font-size: 26px; font-weight: 400; letter-spacing: 3px; }
+.head p { color: #999; margin: 0; font-size: 14px; }
+.head nav { margin-top: 14px; }
+.head nav a { color: #666; margin: 0 10px; text-decoration: none; font-size: 14px; }
+.wrap { max-width: 680px; margin: 10px auto 50px; padding: 0 18px; }
+.post-item { padding: 18px 0; border-bottom: 1px solid #eee; }
+.post-item h2 { margin: 0 0 6px; font-size: 20px; font-weight: 400; }
+.post-item h2 a { color: #333; text-decoration: none; }
+.post-item h2 a:hover { color: #6a8f3c; }
+.date { color: #aaa; font-size: 13px; }
+.lock { font-size: 12px; background: #eee; color: #888; border-radius: 3px; padding: 0 6px; margin-left: 6px; }
+article h1 { font-weight: 400; font-size: 26px; margin: 20px 0 6px; }
+article p { line-height: 2; margin: 0 0 16px; font-size: 16px; }
+article .date { margin-bottom: 24px; display: block; }
+.pw { border: 1px solid #ddd; background: #fff; padding: 18px; text-align: center; margin-top: 20px; }
+.pw input { padding: 7px; border: 1px solid #ccc; width: 200px; }
+.pw button { padding: 7px 16px; border: 0; background: #6a8f3c; color: #fff; cursor: pointer; }
+.pw .hint { color: #999; font-size: 13px; margin-top: 10px; }
+.pw .err { color: #c33; font-size: 13px; min-height: 18px; }
+.letter p { text-indent: 0; }
+.about p { line-height: 1.9; }
+footer { text-align: center; color: #bbb; font-size: 12px; padding: 20px 0 40px; }
+</style>
+</head>
+<body>
+<header class="head"><img src="assets/img/av-xuhe.jpg" alt=""><h1>禾的小站</h1><p>记点东西</p><nav><a href="#/">文章</a><a href="#/about">关于</a></nav></header>
+<main class="wrap" id="main"></main>
+<footer>禾的小站 · 本站内容为虚构作品《河灯秘事》的一部分</footer>
+<script>LANG.dom()</script>
+<script>LANG.js('js/core.js')</script>
+<script>LANG.js('js/page-blog.js')</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><script src="js/platform.js"></script><script src="js/lang.js"></script><script>(function(w,d){var q=[],ne=0,B=w.bearStats={g:"xiaoming",b:"gh-20261223",q:q,platform:(w.GAME_PLATFORM||{}).id||"",lang:(w.LANG||{}).cur||""};function f(k){return function(){if(!B.live&&q.length<300)q.push([Date.now(),k].concat([].slice.call(arguments)))}}function er(k,a,m){if(!B.live&&ne<20&&q.length<300){ne++;q.push([Date.now(),'e',k,a,m])}}function fn(u){return String(u||'').split(/[?#]/)[0].split('/').pop()}B.p=f('p');B.screen=f('screen');B.init=f('init');B.off=f('off');q.push([Date.now(),'h',location.hash]);w.addEventListener('hashchange',function(){if(!B.live&&q.length<300)q.push([Date.now(),'h',location.hash])});d.addEventListener('click',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'c',e.target])},true);d.addEventListener('submit',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'s',e.target])},true);d.addEventListener('keydown',function(e){var t=e.target;if(!B.live&&e.key==='Enter'&&!e.isComposing&&!e.shiftKey&&t&&/^(INPUT|TEXTAREA)$/.test(t.tagName)&&q.length<300)q.push([Date.now(),'k',t])},true);w.addEventListener('error',function(e){try{var t=e.target;if(t&&t!==w&&t.tagName&&(t.src||t.href))er('load',t.tagName.toLowerCase(),fn(t.src||t.href));else er('js',fn(e.filename)+':'+(e.lineno||0),e.message)}catch(x){}},true);w.addEventListener('unhandledrejection',function(e){try{var r=e.reason;er('promise','',r&&r.message?r.message:String(r))}catch(x){}});if((w.GAME_PLATFORM||{}).stats)w.addEventListener('load',function(){setTimeout(function(){var s=d.createElement('script');s.src=/\.github\.io$/.test(location.hostname)?"/stats/bear-stats.js":"bear-stats.js";s.async=true;d.head.appendChild(s)},50)})})(window,document)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宁川融媒</title>
+<link rel="stylesheet" href="css/common.css">
+<style>
+body { background: #fff; color: #1f1f1f; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+.nw-top { border-bottom: 3px solid #1757a6; }
+.nw-top .in { max-width: 1000px; margin: 0 auto; padding: 14px 16px 8px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.nw-logo { color: #1757a6; font-size: 30px; font-weight: 800; letter-spacing: 2px; text-decoration: none; }
+.nw-logo small { display: block; font-size: 12px; color: #888; letter-spacing: 0; font-weight: 400; }
+.nw-search { display: flex; }
+.nw-search input { border: 1px solid #1757a6; padding: 6px 10px; width: 220px; }
+.nw-search button { background: #1757a6; color: #fff; border: 0; padding: 0 14px; cursor: pointer; }
+.nw-nav { background: #1757a6; }
+.nw-nav .in { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; }
+.nw-nav a { color: #fff; text-decoration: none; padding: 8px 14px; font-size: 15px; }
+.nw-wrap { max-width: 1000px; margin: 18px auto 40px; padding: 0 16px; display: flex; gap: 24px; }
+.nw-main { flex: 1; min-width: 0; }
+.nw-side { width: 260px; flex: none; }
+.flash { background: #fff4f4; border-left: 4px solid #d32f2f; padding: 10px 14px; margin-bottom: 18px; }
+.flash b { color: #d32f2f; margin-right: 8px; }
+.flash a { color: #222; }
+.head-news { display: flex; gap: 16px; margin-bottom: 18px; }
+.head-news img { width: 300px; height: 190px; object-fit: cover; }
+.head-news h2 { margin: 0 0 8px; font-size: 21px; }
+.head-news h2 a { color: #111; text-decoration: none; }
+.list-item { padding: 10px 0; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; gap: 10px; }
+.list-item a { color: #222; text-decoration: none; }
+.list-item a:hover { color: #1757a6; text-decoration: underline; }
+.list-item span { color: #999; font-size: 13px; flex: none; }
+.side-box { border: 1px solid #e6e6e6; margin-bottom: 14px; }
+.side-box h3 { margin: 0; background: #f4f7fb; font-size: 15px; padding: 8px 12px; border-bottom: 1px solid #e6e6e6; }
+.side-box ol { margin: 8px 0; padding-left: 30px; font-size: 14px; }
+.side-box li { margin: 6px 0; }
+.article h1 { font-size: 26px; margin: 0 0 10px; line-height: 1.4; }
+.article .src { color: #888; font-size: 13px; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 16px; }
+.article p { font-size: 16px; line-height: 1.95; margin: 0 0 14px; text-indent: 2em; }
+.article figure { margin: 18px 0; text-align: center; }
+.article figure img { max-width: 100%; cursor: zoom-in; }
+.article figcaption { font-size: 13px; color: #666; margin-top: 6px; }
+.editor { color: #999; font-size: 13px; text-align: right; }
+footer { background: #f4f7fb; text-align: center; font-size: 12px; color: #888; padding: 18px 10px 30px; line-height: 1.8; }
+@media (max-width: 760px) { .nw-wrap { flex-direction: column; } .nw-side { width: auto; } .head-news { flex-direction: column; } .head-news img { width: 100%; } }
+</style>
+</head>
+<body>
+<header class="nw-top"><div class="in"><a class="nw-logo" href="#/">宁川融媒<small>宁川县融媒体中心</small></a><form class="nw-search" id="sf"><input id="q" placeholder="搜索新闻" aria-label="搜索新闻"><button type="submit">搜索</button></form></div></header>
+<nav class="nw-nav"><div class="in"><a href="#/">首页</a><a href="#/">本地要闻</a><a href="#/">乡镇动态</a><a href="#/">民生</a><a href="#/">应急</a><a href="#/">文旅</a></div></nav>
+<div class="nw-wrap"><main class="nw-main" id="main"></main><aside class="nw-side" id="side"></aside></div>
+<footer>宁川县融媒体中心 主办　新闻热线见报社公告<br>本站内容为虚构作品《河灯秘事》的一部分，人物、机构与事件均为虚构</footer>
+<script>LANG.dom()</script>
+<script>LANG.js('js/lunar-data.js')</script>
+<script>LANG.js('js/core.js')</script>
+<script>LANG.js('js/page-news.js')</script>
+</body>
+</html>

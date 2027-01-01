@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><script src="js/platform.js"></script><script src="js/lang.js"></script><script>(function(w,d){var q=[],ne=0,B=w.bearStats={g:"xiaoming",b:"gh-20261223",q:q,platform:(w.GAME_PLATFORM||{}).id||"",lang:(w.LANG||{}).cur||""};function f(k){return function(){if(!B.live&&q.length<300)q.push([Date.now(),k].concat([].slice.call(arguments)))}}function er(k,a,m){if(!B.live&&ne<20&&q.length<300){ne++;q.push([Date.now(),'e',k,a,m])}}function fn(u){return String(u||'').split(/[?#]/)[0].split('/').pop()}B.p=f('p');B.screen=f('screen');B.init=f('init');B.off=f('off');q.push([Date.now(),'h',location.hash]);w.addEventListener('hashchange',function(){if(!B.live&&q.length<300)q.push([Date.now(),'h',location.hash])});d.addEventListener('click',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'c',e.target])},true);d.addEventListener('submit',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'s',e.target])},true);d.addEventListener('keydown',function(e){var t=e.target;if(!B.live&&e.key==='Enter'&&!e.isComposing&&!e.shiftKey&&t&&/^(INPUT|TEXTAREA)$/.test(t.tagName)&&q.length<300)q.push([Date.now(),'k',t])},true);w.addEventListener('error',function(e){try{var t=e.target;if(t&&t!==w&&t.tagName&&(t.src||t.href))er('load',t.tagName.toLowerCase(),fn(t.src||t.href));else er('js',fn(e.filename)+':'+(e.lineno||0),e.message)}catch(x){}},true);w.addEventListener('unhandledrejection',function(e){try{var r=e.reason;er('promise','',r&&r.message?r.message:String(r))}catch(x){}});if((w.GAME_PLATFORM||{}).stats)w.addEventListener('load',function(){setTimeout(function(){var s=d.createElement('script');s.src=/\.github\.io$/.test(location.hostname)?"/stats/bear-stats.js":"bear-stats.js";s.async=true;d.head.appendChild(s)},50)})})(window,document)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宁川县民间应急救援队</title>
+<link rel="stylesheet" href="css/common.css">
+<style>
+body { background: #f4f5f7; color: #222; }
+.rs-top { background: #c62828; color: #fff; }
+.rs-top .in { max-width: 960px; margin: 0 auto; padding: 14px 16px; display: flex; align-items: center; gap: 14px; }
+.rs-top .logo { width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #c62828; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 22px; }
+.rs-top h1 { margin: 0; font-size: 20px; }
+.rs-top small { opacity: .8; }
+.rs-nav { background: #a61f1f; }
+.rs-nav .in { max-width: 960px; margin: 0 auto; display: flex; padding: 0 8px; }
+.rs-nav a { color: #fff; text-decoration: none; padding: 10px 14px; font-size: 14px; }
+.rs-nav a:hover, .rs-nav a.on { background: rgba(255, 255, 255, .15); }
+.rs-wrap { max-width: 960px; margin: 18px auto 40px; padding: 0 16px; }
+.box { background: #fff; border-radius: 6px; padding: 18px 20px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); }
+.box h2 { margin: 0 0 10px; font-size: 18px; border-left: 4px solid #c62828; padding-left: 10px; }
+.box p { margin: 6px 0; font-size: 14px; color: #444; }
+.query { display: flex; gap: 8px; margin: 12px 0; }
+.query input { flex: 1; padding: 9px 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 15px; }
+.query button { background: #c62828; color: #fff; border: 0; border-radius: 4px; padding: 0 20px; cursor: pointer; }
+.msg { font-size: 14px; color: #c62828; min-height: 20px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: center; }
+.stats div { background: #fafafa; border-radius: 6px; padding: 12px; }
+.stats b { display: block; font-size: 24px; color: #c62828; }
+table.log { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.log td { border-bottom: 1px solid #eee; padding: 8px 6px; vertical-align: top; }
+table.log td.t { width: 110px; color: #666; font-family: Consolas, monospace; }
+.meta { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 20px; font-size: 14px; }
+.meta span { color: #888; }
+.drone img { width: 100%; max-width: 640px; display: block; margin-top: 8px; cursor: zoom-in; }
+.news-item { padding: 8px 0; border-bottom: 1px dashed #ddd; font-size: 14px; }
+.news-item span { color: #999; margin-right: 10px; font-family: Consolas, monospace; }
+footer { text-align: center; font-size: 12px; color: #999; padding: 10px 0 30px; }
+</style>
+</head>
+<body>
+<header class="rs-top"><div class="in"><div class="logo">救</div><div><h1>宁川县民间应急救援队</h1><small>公益 · 志愿 · 24小时求助热线（见队员手册）</small></div></div></header>
+<nav class="rs-nav"><div class="in"><a href="#/">首页</a><a href="#/query">求助登记查询</a><a href="#/about">队伍介绍</a><a href="#/join">志愿者招募</a></div></nav>
+<main class="rs-wrap" id="main"></main>
+<footer>宁川县民间应急救援队 · 本站内容为虚构作品《河灯秘事》的一部分</footer>
+<script>LANG.dom()</script>
+<script>LANG.js('js/lunar-data.js')</script>
+<script>LANG.js('js/core.js')</script>
+<script>LANG.js('js/page-rescue.js')</script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><script src="js/platform.js"></script><script src="js/lang.js"></script><script>(function(w,d){var q=[],ne=0,B=w.bearStats={g:"xiaoming",b:"gh-20261223",q:q,platform:(w.GAME_PLATFORM||{}).id||"",lang:(w.LANG||{}).cur||""};function f(k){return function(){if(!B.live&&q.length<300)q.push([Date.now(),k].concat([].slice.call(arguments)))}}function er(k,a,m){if(!B.live&&ne<20&&q.length<300){ne++;q.push([Date.now(),'e',k,a,m])}}function fn(u){return String(u||'').split(/[?#]/)[0].split('/').pop()}B.p=f('p');B.screen=f('screen');B.init=f('init');B.off=f('off');q.push([Date.now(),'h',location.hash]);w.addEventListener('hashchange',function(){if(!B.live&&q.length<300)q.push([Date.now(),'h',location.hash])});d.addEventListener('click',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'c',e.target])},true);d.addEventListener('submit',function(e){if(!B.live&&q.length<300)q.push([Date.now(),'s',e.target])},true);d.addEventListener('keydown',function(e){var t=e.target;if(!B.live&&e.key==='Enter'&&!e.isComposing&&!e.shiftKey&&t&&/^(INPUT|TEXTAREA)$/.test(t.tagName)&&q.length<300)q.push([Date.now(),'k',t])},true);w.addEventListener('error',function(e){try{var t=e.target;if(t&&t!==w&&t.tagName&&(t.src||t.href))er('load',t.tagName.toLowerCase(),fn(t.src||t.href));else er('js',fn(e.filename)+':'+(e.lineno||0),e.message)}catch(x){}},true);w.addEventListener('unhandledrejection',function(e){try{var r=e.reason;er('promise','',r&&r.message?r.message:String(r))}catch(x){}});if((w.GAME_PLATFORM||{}).stats)w.addEventListener('load',function(){setTimeout(function(){var s=d.createElement('script');s.src=/\.github\.io$/.test(location.hostname)?"/stats/bear-stats.js":"bear-stats.js";s.async=true;d.head.appendChild(s)},50)})})(window,document)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>河灯秘事</title>
+<meta name="description" content="一部民俗悬疑网页解谜。白鹭渡的老人说，七月里，莫在河边喊人的大名。">
+<meta name="theme-color" content="#0a0d0f">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/river.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/lang.css">
+</head>
+<body class="home-body">
+<main class="home">
+  <h1>河灯秘事</h1>
+  <p class="sub">一部民俗悬疑网页解谜</p>
+  <p class="saying">白鹭渡的老人说，<br>七月里，莫在河边喊人的大名。</p>
+  <div class="story">
+    <p>你叫程溪，人在外地，手里只有一部手机。</p>
+    <p>二舅家的表妹许禾今年二十岁，暑假回白鹭渡的奶奶家，帮着把族谱录进电脑。八月二十五日夜里九点多，她出门以后再没回来。手机在渡口的台阶上找到。搜救队说，十一点多，河中间有人应了一声。</p>
+  </div>
+  <a class="start" href="phone.html">开始游戏</a>
+  <ul class="facts"><li>手机、电脑都能玩</li><li>没有声音</li><li>四种结局</li><li>进度自动保存在本机浏览器</li></ul>
+</main>
+<div class="home-river" id="river"></div>
+<footer class="home-foot"><div class="in">
+  <div class="notes">
+    <p>部分线索需要在游戏外搜索。游戏里的外部账号由作者创建，请勿打扰同名用户。</p>
+    <p>不建议按 F12 翻源码，答案和结局都写在里面，翻到就没意思了。</p>
+  </div>
+  <a class="home-banner" href="https://xiaoxiong-game.github.io/portfolio/full.html" target="_blank" rel="noopener"><span class="hb-in"><b>小熊饼干的作品集</b><span class="hb-t">许禾她们不查案的时候，就爱在这儿吃冰粉。</span><i>去逛逛 ↗</i></span></a>
+  <p class="works"><a href="https://miyeji.cn/games/zhong-kan-liu-lin-yu-ye-jiu-an" target="_blank" rel="noopener">《重勘：柳林雨夜旧案》 ↗</a><a href="https://miyeji.cn/games/dong-ye-liu-xing" target="_blank" rel="noopener">新作：《冬夜流星》 ↗</a></p>
+  <div class="credit">
+    <div class="who">
+      <p class="by">故事纯属虚构 · 作者：小熊饼干</p>
+      <p>游戏里的地名、人物、机构和事件都是编的，与现实中同名的地点和人物无关。民俗说法有的来自民间，有的是为故事编的，请勿当真。</p>
+    </div>
+    <figure class="qr"><img src="assets/img/author-xhs-qr3.png" width="384" height="384" alt="小熊饼干的小红书二维码"><figcaption>小红书</figcaption></figure>
+  </div>
+</div></footer>
+<script>LANG.dom()</script>
+<script>LANG.js('js/river.js')</script>
+<script>LANG.js('js/page-index.js')</script>
+</body>
+</html>
